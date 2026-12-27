@@ -84,6 +84,7 @@ def fetch_all():
     today = dt.datetime.now(dt.timezone.utc).date()
     user = gh("/users/" + LOGIN)
     repos_raw = gh("/users/%s/repos?per_page=100&type=owner" % LOGIN)
+    repos_raw = [r for r in repos_raw if r["name"].lower() != LOGIN.lower()]
 
     gql = graphql(
         """
@@ -224,7 +225,7 @@ def fetch_all():
             "joined": (user.get("created_at") or "")[:10],
             "followers": user.get("followers", 0),
             "following": user.get("following", 0),
-            "publicRepos": user.get("public_repos", len(repos_raw)),
+            "publicRepos": len(repos_raw),
             "originalRepos": len(original),
             "forks": fork_count,
             "lastPush": last_push,

@@ -6,15 +6,15 @@
     "joined": "2022-12-15",
     "followers": 4,
     "following": 2,
-    "publicRepos": 13,
-    "originalRepos": 11,
+    "publicRepos": 12,
+    "originalRepos": 10,
     "forks": 2,
     "lastPush": "2026-12-27"
   },
   "totals": {
     "stars": 29,
     "forks": 9,
-    "contributions": 74
+    "contributions": 77
   },
   "years": [
     {
@@ -65,8 +65,8 @@
     },
     {
       "year": 2026,
-      "total": 68,
-      "commits": 55,
+      "total": 71,
+      "commits": 58,
       "repos": 11,
       "days": [
         [
@@ -127,7 +127,7 @@
         ],
         [
           "2026-12-27",
-          4
+          7
         ]
       ]
     }
@@ -302,24 +302,6 @@
       "pinned": false,
       "mapLabel": "AHME-MCP",
       "labelPos": "right"
-    },
-    {
-      "name": "DexopT",
-      "desc": "Public dossier: GitHub profile screen, generated daily from live GitHub data",
-      "lang": null,
-      "color": null,
-      "stars": 0,
-      "forks": 0,
-      "created": "2026-12-27",
-      "pushed": "2026-12-27",
-      "license": null,
-      "bytes": 0,
-      "topics": [],
-      "url": "https://github.com/DexopT/DexopT",
-      "site": null,
-      "pinned": false,
-      "mapLabel": "DexopT",
-      "labelPos": "above"
     },
     {
       "name": "avd-kernelsu-ci",
