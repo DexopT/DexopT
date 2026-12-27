@@ -1,4 +1,4 @@
-<a href="https://dexopt.github.io/DexopT/"><img src="assets/dossier.svg" alt="DexopT public dossier: Yılmaz KARAAĞAÇ, contribution signal, language composition, repository index and output map" width="100%"></a>
+<a href="https://dexopt.github.io/DexopT/"><img src="assets/dossier.svg?v=2" alt="DexopT public dossier: Yılmaz KARAAĞAÇ, contribution signal, language composition, repository index and output map" width="100%"></a>
 
 <p>
   <a href="https://dexopt.github.io/DexopT/"><b>Open the interactive dossier</b></a>
