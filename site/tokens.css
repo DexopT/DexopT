@@ -1,0 +1,46 @@
+:root {
+  --paper: oklch(0.958 0.013 86);
+  --paper-2: oklch(0.928 0.016 84);
+  --paper-3: oklch(0.895 0.018 82);
+  --ink: oklch(0.205 0.012 70);
+  --ink-2: oklch(0.38 0.012 70);
+  --ink-3: oklch(0.49 0.012 72);
+  --rule: color-mix(in oklch, var(--ink) 16%, transparent);
+  --rule-strong: color-mix(in oklch, var(--ink) 34%, transparent);
+  --signal: oklch(0.55 0.205 32);
+  --signal-ink: oklch(0.47 0.185 30);
+  --signal-soft: color-mix(in oklch, var(--signal) 10%, var(--paper));
+  --focus: oklch(0.47 0.185 30);
+
+  --font-display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --fs-display: clamp(3rem, 7.2vw, 6.4rem);
+  --fs-h2: clamp(1.9rem, 3.4vw, 2.85rem);
+  --fs-body: 1.0625rem;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 36px;
+  --s-8: 48px;
+  --s-9: 56px;
+  --s-10: 72px;
+  --s-11: 96px;
+  --s-12: 144px;
+
+  --radius-control: 2px;
+  --radius-dialog: 4px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 240ms;
+  --dur-slow: 460ms;
+  --page-max: 1240px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --folio-w: 40px;
+  --topbar-h: 56px;
+}
