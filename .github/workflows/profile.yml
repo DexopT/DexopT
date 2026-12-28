@@ -1,12 +1,13 @@
-name: Refresh profile dossier
+name: Refresh wanted poster
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     paths:
       - "site/**"
+      - "assets/parchment.jpg"
       - ".github/workflows/profile.yml"
       - "README.md"
 
@@ -23,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Install generator dependencies
         run: python3 -m pip install --quiet pillow fonttools brotli
-      - name: Regenerate data, poster and interactive dossier
+      - name: Regenerate wanted poster
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 site/generate.py
@@ -35,6 +36,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "chore: refresh profile dossier [skip ci]"
+            git commit -m "chore: refresh wanted poster [skip ci]"
             git push
           fi
