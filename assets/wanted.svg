@@ -78,7 +78,7 @@
 <text x="450.0" y="899.6" class="slab" font-size="16" fill="#f4e4c2" text-anchor="middle" letter-spacing="1.5">CONTRIBUTIONS &amp; ACTIVITIES</text>
 <rect x="70.0" y="910.0" width="760.0" height="158.0" fill="#f4e4c2" stroke="#33210f" stroke-width="1.6" rx="5" fill-opacity="0.45"/>
 <text x="84.0" y="932.0" class="cond" font-size="13" fill="#33210f" letter-spacing="1.2" font-weight="700">COMMITS &amp; TRAIL ACTIVITY</text>
-<text x="816.0" y="932.0" class="cond" font-size="13" fill="#33210f" text-anchor="end" letter-spacing="1.2" font-weight="700">LAST 365 DAYS ON THE RUN: 74 CONTRIBUTIONS</text>
+<text x="816.0" y="932.0" class="cond" font-size="13" fill="#33210f" text-anchor="end" letter-spacing="1.2" font-weight="700">LAST 365 DAYS ON THE RUN: 75 CONTRIBUTIONS</text>
 <rect x="84.0" y="940.0" width="9.6" height="9.6" fill="#d2bd94" rx="1.5"/>
 <rect x="84.0" y="953.9" width="9.6" height="9.6" fill="#d2bd94" rx="1.5"/>
 <rect x="84.0" y="967.8" width="9.6" height="9.6" fill="#d2bd94" rx="1.5"/>
@@ -446,11 +446,11 @@
 <rect x="806.4" y="940.0" width="9.6" height="9.6" fill="#53903f" rx="1.5"/>
 <rect x="806.4" y="953.9" width="9.6" height="9.6" fill="#b9cd90" rx="1.5"/>
 <rect x="84.0" y="1044.0" width="10.0" height="10.0" fill="#53903f" stroke="#33210f" stroke-width="0.8" rx="1.5"/>
-<text x="100.0" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">61 COMMIT CONTRIBUTIONS</text>
-<rect x="302.8" y="1044.0" width="10.0" height="10.0" fill="#88b56a" stroke="#33210f" stroke-width="0.8" rx="1.5"/>
-<text x="318.8" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">16 ACTIVE DAYS</text>
-<polygon points="469.7,1043.0 471.2,1047.0 475.4,1047.1 472.1,1049.8 473.2,1053.9 469.7,1051.5 466.2,1053.9 467.3,1049.8 464.0,1047.1 468.2,1047.0" fill="#33210f"/>
-<text x="480.7" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">29 STARS CAPTURED</text>
+<text x="100.0" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">62 COMMIT CONTRIBUTIONS</text>
+<rect x="304.1" y="1044.0" width="10.0" height="10.0" fill="#88b56a" stroke="#33210f" stroke-width="0.8" rx="1.5"/>
+<text x="320.1" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">16 ACTIVE DAYS</text>
+<polygon points="470.4,1043.0 471.8,1047.0 476.1,1047.1 472.8,1049.8 473.9,1053.9 470.4,1051.5 466.8,1053.9 468.0,1049.8 464.7,1047.1 468.9,1047.0" fill="#33210f"/>
+<text x="481.4" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">29 STARS CAPTURED</text>
 <rect x="651.0" y="1044.0" width="10.0" height="10.0" fill="#b9cd90" stroke="#33210f" stroke-width="0.8" rx="1.5"/>
 <text x="667.0" y="1054.0" class="cond" font-size="13" fill="#33210f" letter-spacing="0.6" font-weight="600">10 REPOSITORIES ON THE RUN</text>
 <text x="450.0" y="1104.0" class="slab" font-size="21" fill="#33210f" text-anchor="middle">LAST SEEN: PUSHING TO MAIN ON 28 DEC 2026</text>
