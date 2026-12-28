@@ -15,6 +15,8 @@ ASSETS = ROOT / "assets"
 FONTS = ASSETS / "fonts"
 
 LOGIN = "DexopT"
+DISPLAY_NAME = "Yılmaz Karaağaç"
+ALIAS = "DexopT"
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 API = "https://api.github.com"
 
@@ -333,10 +335,11 @@ def build_svg(data, portrait_bytes, parchment_bytes):
     add('<image x="312" y="235" width="276" height="276" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,%s"/>'
         % base64.b64encode(portrait_bytes).decode("ascii"))
     add(rect(312, 235, 276, 276, "none", stroke=INK, sw=1))
-    add(txt(W / 2, 543, p["login"].upper(), "slab", 38, INK, anchor="middle", ls=1.5))
-    aliases = "ALIASES: %s / SECURITY TOOLSMITH" % p["name"].upper()
-    aliases = fit_text(aliases, 12.5, "BarlowCondensed-700", 292, ls=1.1)
-    add(txt(W / 2, 566, aliases, "cond", 12.5, INK, anchor="middle", ls=1.1, weight=700))
+    name_size = min(38.0, 38.0 * 292.0 / max(text_width(DISPLAY_NAME, 38, "Bevan-400"), 1))
+    add(txt(W / 2, 543, DISPLAY_NAME, "slab", round(name_size, 1), INK, anchor="middle"))
+    alias_line = "ALIAS: " + ALIAS
+    alias_line = fit_text(alias_line, 14, "BarlowCondensed-700", 292, ls=1.4)
+    add(txt(W / 2, 566, alias_line, "cond", 14, INK, anchor="middle", ls=1.4, weight=700))
 
     add(txt(W / 2, 616, "FOR NOTORIOUS CONTRIBUTIONS & CODE CRIMES", "slab", 25, INK, anchor="middle"))
     reward_line = "REWARD $%s IN GREEN COMMITS" % "{:,}".format(reward)
@@ -426,7 +429,13 @@ def build_svg(data, portrait_bytes, parchment_bytes):
         add(txt(lx + 16, legend_y, label, "cond", 13, INK, weight=600, ls=0.6))
         lx += w + step
 
-    add(txt(W / 2, 1104, "LAST SEEN: PUSHING TO MAIN ON " + fmt_date(p["lastPush"]), "slab", 21, INK, anchor="middle"))
+    seen_label = "LAST SEEN: PUSHING TO MAIN ON "
+    seen_date = fmt_date(p["lastPush"])
+    lw1 = text_width(seen_label, 21, "Bevan-400")
+    lw2 = text_width(seen_date, 23, "BarlowCondensed-700") + len(seen_date) * 1.2
+    sx0 = W / 2 - (lw1 + lw2) / 2
+    add(txt(sx0, 1104, seen_label, "slab", 21, INK))
+    add(txt(sx0 + lw1, 1104, seen_date, "cond", 23, INK, weight=700, ls=1.2))
     add(txt(W / 2, 1140, "CONTACT: GITHUB.COM/" + p["login"].upper(), "slab", 26, INK, anchor="middle", ls=0.5))
     legal = "BY ORDER OF THE CODE SHERIFF"
     lw = text_width(legal, 13, "Bevan-400") + len(legal) * 1.5
@@ -447,8 +456,13 @@ def main():
     if not avatar_url:
         raise SystemExit("avatar URL missing from GitHub user payload")
     req = urllib.request.Request(avatar_url + ("&" if "?" in avatar_url else "?") + "s=560",
-                                 headers={"User-Agent": LOGIN + "-wanted"})
-    portrait_raw = urllib.request.urlopen(req, timeout=40).read()
+                                 headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        portrait_raw = urllib.request.urlopen(req, timeout=40).read()
+    except Exception:
+        portrait_raw = b""
+    if len(portrait_raw) < 12000:
+        portrait_raw = (ASSETS / "avatar.jpg").read_bytes()
     portrait = make_portrait(portrait_raw)
     parchment = (ASSETS / "parchment.jpg").read_bytes()
 
