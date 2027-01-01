@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-01",
   "profile": {
     "login": "DexopT",
     "name": "Yılmaz KARAAĞAÇ",
@@ -21,7 +21,7 @@
     "commits": 63,
     "activeDays": 16,
     "from": "2025-12-28",
-    "to": "2026-12-31",
+    "to": "2027-01-01",
     "weeks": [
       [
         {
@@ -1602,6 +1602,10 @@
         },
         {
           "date": "2026-12-31",
+          "count": 0
+        },
+        {
+          "date": "2027-01-01",
           "count": 0
         }
       ]
